@@ -1,7 +1,5 @@
 # Hi, I'm AFA 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&color=1a73e8&style=flat-square&label=Profile+Views)
-
 Full-stack web developer building real-world web applications from the ground up. I work with **Django, Django REST Framework, and MySQL** on the backend, and **HTML, CSS, Bootstrap, and JavaScript** on the frontend.
 
 I'm currently working on my first three projects, each solving a different real-world problem:
